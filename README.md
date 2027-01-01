@@ -4,6 +4,20 @@ A small menu bar app that controls the glowing logo on MacBook Pro models that h
 
 Download page: https://logolite.byhb.uk
 
+Free and open source. Needs a MacBook Pro with the glowing logo and macOS 14.2 or later.
+
+## Build it yourself
+
+You need the Xcode Command Line Tools (`xcode-select --install`). Then run:
+
+```bash
+git clone https://github.com/HarrisonBaileyWebDesign/logolite.git
+cd logolite
+bash app/build.sh
+```
+
+This builds LogoLite, replaces any copy in your Applications folder and opens it.
+
 ## Repo layout
 
 - `app/LogoLite.swift` — the whole app (SwiftUI menu bar extra)
@@ -29,3 +43,11 @@ LogoLite talks to macOS's brightness service (CoreBrightness, a private framewor
 Music mode listens with a Core Audio process tap (audio only, no screen recording), low-pass filters at ~120 Hz and flashes on sudden jumps in bass energy.
 
 These are undocumented and could change in any macOS update. Not affiliated with Apple.
+
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+[MIT](LICENSE)
